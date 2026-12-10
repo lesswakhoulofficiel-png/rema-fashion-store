@@ -37,7 +37,7 @@ function validToken(token) {
   if (actual.length !== expected.length || !crypto.timingSafeEqual(actual, expected)) return false;
   try {
     const data = JSON.parse(Buffer.from(parts[0], 'base64url').toString('utf8'));
-    return Number.isFinite(data.exp) && data.exp > Date.now() && data.iat <= Date.now();
+    return Number.isFinite(data.exp) && data.exp > Date.now() && data.iat <= Date.now() && sessions.get(token) > Date.now();
   } catch { return false; }
 }
 function bearer(req) {

@@ -15,7 +15,7 @@ function App(){
  const [cart,setCart]=useState([]);
  const [category,setCategory]=useState('Tout');
  const [query,setQuery]=useState('');
- const [admin,setAdmin]=useState(()=>window.location.pathname==='/admin');
+ const [admin,setAdmin]=useState(()=>window.location.pathname==='/admin'||new URLSearchParams(window.location.search).get('admin')==='1');
  const [adminToken,setAdminToken]=useState('');
  const [adminPassword,setAdminPassword]=useState('');
  const [authError,setAuthError]=useState('');

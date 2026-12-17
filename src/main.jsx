@@ -5,9 +5,10 @@ import './style.css';
 const WA = '221779866311';
 const API = 'https://keur-mame-maty-api.onrender.com';
 const starter = [
- {id:1,name:'Ensemble élégant',category:'Mode',price:25000,description:'Une silhouette chic pour vos sorties.',image:'https://images.unsplash.com/photo-153910'+'9136881-3be0616acf4b?auto=format&fit=crop&w=900&q=85',sizes:'S, M, L',stock:8},
+ {id:1,name:'Sac élégant',category:'Sacs',price:18000,description:'Un accessoire pratique pour tous les jours.',image:'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85',sizes:'Unique',stock:5},
  {id:2,name:'Sneakers urbaines',category:'Chaussures',price:30000,description:'Confort et style au quotidien.',image:'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85',sizes:'39, 40, 41, 42, 43',stock:6},
- {id:3,name:'Sac signature',category:'Accessoires',price:18000,description:'La touche finale de votre look.',image:'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85',sizes:'Unique',stock:5},
+ {id:3,name:'Soin beauté',category:'Beauté',price:8500,description:'Un indispensable de votre routine.',image:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85',sizes:'',stock:10},
+ {id:4,name:'Décoration maison',category:'Maison',price:12000,description:'Une touche chaleureuse pour votre intérieur.',image:'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85',sizes:'',stock:4},
 ];
 const money = n => new Intl.NumberFormat('fr-FR').format(Number(n)||0)+' FCFA';
 function App(){

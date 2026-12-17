@@ -4,7 +4,7 @@ import crypto from 'node:crypto';
 const PORT = Number(process.env.PORT || 3000);
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || '';
 const SESSION_SECRET = process.env.SESSION_SECRET || '';
-const ALLOWED_ORIGIN = 'https://rema-fashion-store.onrender.com';
+const ALLOWED_ORIGIN = 'https://keur-mame-maty.onrender.com';
 const sessions = new Map();
 const loginAttempts = new Map();
 const WINDOW_MS = 15 *  60 * 1000;
@@ -86,4 +86,4 @@ const server = http.createServer(async (req, res) => {
   if (req.url === '/api/admin/logout' && req.method === 'POST') { sessions.delete(token); return send(res, 200, {ok:true}, origin); }
   return send(res, 405, {error:'Méthode non autorisée.'}, origin);
 });
-server.listen(PORT, '0.0.0.0', () => console.log('REMA Fashion secure API listening on port ' + PORT));
+server.listen(PORT, '0.0.0.0', () => console.log('Keur Mame Maty secure API listening on port ' + PORT));
